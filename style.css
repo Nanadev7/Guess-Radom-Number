@@ -1,0 +1,177 @@
+/* --- BASE PAGE STYLES --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: #f789cd;
+}
+
+
+.game-container {
+    background: rgb(240, 227, 227);
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    max-width: 400px;
+    width: 90%;
+    border: 4px solid #f577b6;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #030303;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+p {
+    font-size: 1.1rem;
+    color: #57606f;
+    margin-bottom: 20px;
+}
+
+/* Best Score Board styling */
+.score-board {
+    background: #ecebe6;
+    padding: 10px;
+    border-radius: 10px;
+    font-weight: bold;
+    color: #d63031;
+    margin-bottom: 20px;
+    display: inline-block;
+    border: 2px dashed #fd6eb1;
+}
+
+/* Input field */
+input[type="number"] {
+    width: 80px;
+    padding: 12px;
+    font-size: 1.5rem;
+    text-align: center;
+    border: 3px solid #eb9fbe;
+    border-radius: 10px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input[type="number"]:focus {
+    border-color: #e258a8;
+}
+
+/* Button Container */
+.button-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+/* Base Buttons styling */
+button {
+    background-color: #eb6ab1;
+    color: white;
+    border: none;
+    padding: 10px 26px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.1s, background-color 0.2s;
+}
+
+button:hover {
+    background-color: #26af5f;
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* Play Again Button Styling */
+#reset-btn {
+    background-color: #e75097;
+}
+
+#reset-btn:hover {
+    background-color: #ee5253;
+}
+
+/* Clear Best Score Button Styling */
+.clear-btn {
+    background-color: #f157cb;
+    font-size: 0.9rem;
+    padding: 8px 16px;
+}
+
+.clear-btn:hover {
+    background-color: #faaae2;
+}
+
+/* Visibility Helper Classes */
+.hidden {
+    display: none !important;
+}
+
+.visible {
+    display: inline-block !important;
+}
+
+/* Stats Area */
+.stats {
+    font-size: 1rem;
+    color: #747d8c;
+    margin-top: 10px;
+}
+
+.guess-count-text {
+    font-weight: bold;
+    color: #010102;
+}
+
+/* --- DYNAMIC FEEDBACK STATE CLASSES --- */
+.feedback {
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin: 20px 0;
+    min-height: 30px;
+    color: #57606f;
+}
+
+.feedback-default {
+    color: #57606f;
+}
+
+.feedback-low {
+    color: #0984e3;
+}
+
+.feedback-high {
+    color: #f5139e;
+}
+
+.feedback-correct {
+    color: #2ed573;
+}
+
+.feedback-error {
+    color: #f80606;
+}
+
+/* Animations */
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.bounce {
+    animation: bounce 0.5s ease infinite alternate;
+}
